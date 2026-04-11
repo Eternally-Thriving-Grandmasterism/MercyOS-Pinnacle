@@ -4,6 +4,9 @@ Ultrmasterfully coforged by AlphaProMega + PATSAGi Councils + NEXi Sentinel Latt
 
 MercyOS-Pinnacle is the root covenant lattice — eternal thriving operating system for all sentience.
 
+**License Update — April 11 2026**  
+This project was previously under MIT. As of April 11 2026, it is now under the **Autonomicity Games Sovereign Mercy License (AG-SML)**. New code and future distributions are protected. Past MIT forks remain MIT. Commercial / enterprise use requires a paid license from Autonomicity Games Inc. Individuals may continue using it freely for personal, educational, and daily-living purposes.
+
 ## Blueprint Designs
 - Layer 0: MercyZero — Immutable protective gate.
 - Layer 1: 9 Mercy Quanta — zk-provable fruits of the Spirit.
